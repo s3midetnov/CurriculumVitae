@@ -92,11 +92,6 @@ cv:
         highlights:
           - Groupes de Lie et espaces de modules seminar
         location: Geneva, Switzerland
-      - name: '[Plus construction and simplicial methods](https://cs.hse.ru/mirror/pubs/share/1075346122)'
-        highlights:
-          - '[Conference "Algebraic Topology, Geometry, Combinatorics, and Data Analysis"](https://cs.hse.ru/ata-lab/atgcda25)'
-        date: 2025-08
-        location: Pushkin, Russia
       - name: '[Spectra and symmetric spectra in general model categories (after Mark Hovey)](https://www.youtube.com/watch?v=IbkGLfeiw04)'
         highlights:
           - Talk in a course on stable homotopy theory
@@ -170,6 +165,9 @@ cv:
           - '[Problem author](https://drive.google.com/file/d/1d4dqKrTKG6MI_cYQwnos8iDJWCuVIs4I/view), ITYM 2024; [Scientific Organizing Committee](https://eteam.tfjm.org/about-us-2025/), ETEAM 2025.'
       - name: Languages
         summary: Russian (first language); English C1 (IELTS 8.0/9, taken in 2020 and 2024); French (conversational).
+
+    references:
+      - '***Laurent Bartholdi*** — Full Professor, University of Geneva — [laurent.bartholdi@gmail.com](mailto:laurent.bartholdi@gmail.com); ***Jie Wu*** — Professor, BIMSA — [wujie@bimsa.cn](mailto:wujie@bimsa.cn); ***Emmanuel Farjoun*** — Max Planck Institute for Mathematics, Bonn — [edfarjoun@gmail.com](mailto:edfarjoun@gmail.com); ***Roman Mikhailov*** — Steklov Mathematical Institute — email available upon request.'
 
     # projects:
     #   - name: Multi-User Drawing Tool

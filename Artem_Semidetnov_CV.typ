@@ -909,7 +909,7 @@ Aug 2026
 == References
 
 #one-col-entry(
-  content: [#strong[#emph[Laurent Bartholdi]] — Full Professor, University of Geneva — #link("mailto:laurent.bartholdi@gmail.com")[laurent.bartholdi\@gmail.com]; #strong[#emph[Jie Wu]] — Professor, BIMSA — #link("mailto:wujie@bimsa.cn")[wujie\@bimsa.cn]; #strong[#emph[Emmanuel Farjoun]] — Max Planck Institute for Mathematics, Bonn — #link("mailto:edfarjoun@gmail.com")[edfarjoun\@gmail.com]; #strong[#emph[Roman Mikhailov]] — Steklov Mathematical Institute — email available upon request.]
+  content: [#strong[#emph[Laurent Bartholdi]] — Full Professor, University of Geneva — #link("mailto:laurent.bartholdi@gmail.com")[laurent.bartholdi\@gmail.com]; #strong[#emph[Jie Wu]] — Professor, BIMSA — #link("mailto:wujie@bimsa.cn")[wujie\@bimsa.cn]; #strong[#emph[Emmanuel Farjoun]] — Max Planck Institute for Mathematics, Bonn — #link("mailto:edfarjoun@gmail.com")[edfarjoun\@gmail.com]; #strong[#emph[Roman Mikhailov]] — Saint Petersburg State University — email available upon request.]
 )
 
 

@@ -165,5 +165,5 @@
 
 # References
 
-***Laurent Bartholdi*** — Full Professor, University of Geneva — [laurent.bartholdi@gmail.com](mailto:laurent.bartholdi@gmail.com); ***Jie Wu*** — Professor, BIMSA — [wujie@bimsa.cn](mailto:wujie@bimsa.cn); ***Emmanuel Farjoun*** — Max Planck Institute for Mathematics, Bonn — [edfarjoun@gmail.com](mailto:edfarjoun@gmail.com); ***Roman Mikhailov*** — Steklov Mathematical Institute — email available upon request.
+***Laurent Bartholdi*** — Full Professor, University of Geneva — [laurent.bartholdi@gmail.com](mailto:laurent.bartholdi@gmail.com); ***Jie Wu*** — Professor, BIMSA — [wujie@bimsa.cn](mailto:wujie@bimsa.cn); ***Emmanuel Farjoun*** — Max Planck Institute for Mathematics, Bonn — [edfarjoun@gmail.com](mailto:edfarjoun@gmail.com); ***Roman Mikhailov*** — Saint Petersburg State University — email available upon request.
 

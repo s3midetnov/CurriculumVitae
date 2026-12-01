@@ -80,12 +80,6 @@
 - Geneva, Switzerland
 - Groupes de Lie et espaces de modules seminar
 
-## [Plus construction and simplicial methods](https://cs.hse.ru/mirror/pubs/share/1075346122)
-
-- Aug 2025
-- Pushkin, Russia
-- [Conference "Algebraic Topology, Geometry, Combinatorics, and Data Analysis"](https://cs.hse.ru/ata-lab/atgcda25)
-
 ## [Spectra and symmetric spectra in general model categories (after Mark Hovey)](https://www.youtube.com/watch?v=IbkGLfeiw04)
 
 - Nov 2024
@@ -168,4 +162,8 @@
 
 ## Languages
 
+
+# References
+
+***Laurent Bartholdi*** — Full Professor, University of Geneva — [laurent.bartholdi@gmail.com](mailto:laurent.bartholdi@gmail.com); ***Jie Wu*** — Professor, BIMSA — [wujie@bimsa.cn](mailto:wujie@bimsa.cn); ***Emmanuel Farjoun*** — Max Planck Institute for Mathematics, Bonn — [edfarjoun@gmail.com](mailto:edfarjoun@gmail.com); ***Roman Mikhailov*** — Steklov Mathematical Institute — email available upon request.
 

@@ -3,7 +3,7 @@
 
 #let name = "Artem Semidetnov"
 #let locale-catalog-page-numbering-style = context { "Artem Semidetnov - Page " + str(here().page()) + " of " + str(counter(page).final().first()) + "" }
-#let locale-catalog-last-updated-date-style = "Last updated in Nov 2026"
+#let locale-catalog-last-updated-date-style = "Last updated in Dec 2026"
 #let locale-catalog-language = "en"
 #let design-page-size = "us-letter"
 #let design-section-titles-font-size = 1.4em
@@ -681,21 +681,6 @@ June 2026
 #v(design-entries-vertical-space-between-entries)
 #two-col-entry(
   left-content: [
-    #link("https://cs.hse.ru/mirror/pubs/share/1075346122")[#strong[Plus construction and simplicial methods]]
-    #v(-design-text-leading)
-
-    #v(design-highlights-top-margin);#highlights([#link("https://cs.hse.ru/ata-lab/atgcda25")[Conference \"Algebraic Topology, Geometry, Combinatorics, and Data Analysis\"]],)
-  ],
-  right-content: [
-    Pushkin, Russia
-
-Aug 2025
-  ],
-)
-
-#v(design-entries-vertical-space-between-entries)
-#two-col-entry(
-  left-content: [
     #link("https://www.youtube.com/watch?v=IbkGLfeiw04")[#strong[Spectra and symmetric spectra in general model categories \(after Mark Hovey\)]]
     #v(-design-text-leading)
 
@@ -919,5 +904,12 @@ Aug 2026
   ],
 )
 
+
+
+== References
+
+#one-col-entry(
+  content: [#strong[#emph[Laurent Bartholdi]] — Full Professor, University of Geneva — #link("mailto:laurent.bartholdi@gmail.com")[laurent.bartholdi\@gmail.com]; #strong[#emph[Jie Wu]] — Professor, BIMSA — #link("mailto:wujie@bimsa.cn")[wujie\@bimsa.cn]; #strong[#emph[Emmanuel Farjoun]] — Max Planck Institute for Mathematics, Bonn — #link("mailto:edfarjoun@gmail.com")[edfarjoun\@gmail.com]; #strong[#emph[Roman Mikhailov]] — Steklov Mathematical Institute — email available upon request.]
+)
 
 
